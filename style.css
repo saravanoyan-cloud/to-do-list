@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+.app {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #7e1e1e;
+  border-radius: 6px;
+}
+
+#taskInput:focus {
+  outline: none;
+  border-color: #4a7bec;
+}
+
+button {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  transition: background 0.2s;
+}
+
+#addBtn {
+  background: #4a7bec;
+}
+
+#addBtn:hover {
+  background: #3862c7;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #f6f8fb;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+li span {
+  flex: 1;
+  cursor: pointer;
+  color: #333;
+  word-break: break-word;
+}
+
+li button {
+  background: #e5484d;
+}
+
+li button:hover {
+  background: #c93a3f;
+}
+
+li input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.done {
+  opacity: 0.6;
+}
+
+.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ---------- Background controls ---------- */
+
+.theme-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+#bgColor {
+  width: 36px;
+  height: 30px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+}
+
+.preset {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.file-label {
+  padding: 8px 12px;
+  background: #4a7bec;
+  color: white;
+  border-radius: 6px;
+
+}
+
+.animate {
+  animation: animate 1s linear .1s forwards;
+}
+
+@keyframes animate {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translateX(10%);
+  }
+
+  90% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
